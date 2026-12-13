@@ -12,12 +12,38 @@
 
 Noise Monitor measures sound in A, C and Z weighting, logs for hours with the screen off, alerts you when it gets too loud and turns sessions into locked PDF reports or Excel exports. It includes the HSE daily and weekly noise exposure calculator. No audio is ever kept, and it has no internet permission.
 
-- Live A, C and Z weighted sound levels with a trend graph and frequency bands
-- Long recordings that keep going with the screen off, with alerts at a level you choose
-- Calibration against a reference meter
-- HSE daily and weekly noise exposure calculator
-- Reports as PDF, CSV or Excel, with issued revisions that can't be changed
-- No raw audio kept and no internet permission: no adverts, no tracking, no account
+### The meter
+
+- **A, C and Z weighting:** Live levels, averages (Leq) and maximums, with Fast and Slow response.
+- **Trend graph:** Pinch to zoom and pan through a whole session, with gaps and overloads marked.
+- **Frequency bands:** Octave and third-octave bands, with any band the microphone can't measure shown as unavailable rather than guessed.
+- **Statistics:** L10, L50, L90 and more, weighted by time.
+- **Home-screen widget:** The last session's result at a glance.
+
+### Long recordings
+
+- **Screen-off logging:** Keeps measuring for hours with a notification and a Stop button.
+- **Alerts:** A visual alert, with optional sound or vibration, when a level you set is passed, with each event logged.
+- **Clean data:** Overloaded, silent or interrupted stretches are marked and left out of averages, not hidden.
+- **Storage protection:** Logging every one, five or ten seconds, with a warning and a safe stop before your phone runs out of space.
+
+### Calibration
+
+- **Compare with a reference meter:** A step-by-step wizard lines your phone up with a calibrated sound level meter.
+- **Knows your setup:** Each calibration is tied to the microphone and settings used, and you're prompted to check it again after 90 days or a change.
+
+### Work and HSE
+
+- **Noise exposure calculator:** Daily and weekly personal exposure (LEP,d and LEP,w) against the HSE action values of 80 and 85 dB(A), with peaks entered from a proper meter.
+- **Hearing protection:** Check protector ratings using the SNR method with the real-world correction.
+- **Assessments:** Separate records for each worker, site, role and shift, with gaps in coverage clearly flagged.
+
+### Reports and exports
+
+- **PDF reports:** With photos, location if you add it, quality checks and actions with owners and due dates.
+- **Locked revisions:** Issued reports are fixed and fingerprinted (SHA-256), so later edits can't change them.
+- **Excel and CSV:** Full session data, with a summary sheet.
+- **Encrypted backup:** Back up everything with a password (AES-256) and restore it on a new phone.
 
 ## Download the Noise Monitor APK
 
